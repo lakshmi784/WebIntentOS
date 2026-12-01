@@ -1,0 +1,51 @@
+﻿# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Node.js dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+
+# React build outputs
+dist/
+build/
+coverage/
+
+# Java and Gradle build outputs
+.gradle/
+**/build/
+**/target/
+
+# Local IDE files
+.idea/
+*.iml
+.vscode/*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Log files
+*.log
+
+# Private keys and certificates
+*.pem
+*.key
+*.p12
+*.jks
+
+# Local Spring Boot secrets
+application-local.properties
+application-secret.properties
+
+# Database backups
+*.dump
+*.bak
+*_backup.sql
+
+# Temporary files
+*.tmp
+*.temp
