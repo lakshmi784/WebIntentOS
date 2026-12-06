@@ -1,4 +1,4 @@
-﻿# Environment variables and secrets
+# Environment variables and secrets
 .env
 .env.*
 !.env.example
@@ -49,3 +49,11 @@ application-secret.properties
 # Temporary files
 *.tmp
 *.temp
+
+# Private backend configuration
+backend/src/main/resources/application.properties
+
+# Source code backups
+*.bak.*
+*.backup
+*.backup.*
